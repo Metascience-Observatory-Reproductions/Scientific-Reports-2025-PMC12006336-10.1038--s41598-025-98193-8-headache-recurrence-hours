@@ -86,7 +86,7 @@ hours = round(49 + 4.9 * z(89:132));   % "Headache recur after MRI scan (h)"
 - **Distribution.** Normal draws with mean 49 h and standard deviation 4.9 h, rounded to whole hours. No value is clipped or capped.
 - **Stream positions.** Subjects 001–044 take draws 88–131 (0-based; `z(89:132)` in MATLAB), one draw per subject in subject order, with no gap.
 - **The rows the screen did not report.** The screen matched subjects 001–039 (page 1 of the PDF). Subjects 040–044 on page 2 continue the same stream (draws 127–131) and reproduce as well.
-- **Rounding.** Every generated value rounds to the printed integer; the largest difference before rounding is 0.490 h (subject 004, 49.514 printed as 50).
+- **Rounding.** Every generated value rounds to the printed integer; the largest difference before rounding is 0.490 h (subject 015, 49.490 printed as 49).
 - The paper does not say these values were simulated or generated.
 
 "How to reproduce" above shows how to run and check this.
